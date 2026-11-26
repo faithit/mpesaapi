@@ -1,0 +1,28 @@
+{%extends 'base.html'%}
+{%block title%}Pay{%endblock%}
+{%block content%}
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+        <h2 class="text-success">Make payment</h2>
+        <form method="POST" action="{%url 'lipa'%}">
+        {%csrf_token%}
+         <div class="mb-3">
+            <label for="phone">Phone number:</label>
+            <input type="number" id="phone" name="phone" required class="form-control">
+         </div>
+         <div class="mb-3">
+            <label for="amount">Amount:</label>
+            <input type="number" id="amount" name="amount" required class="form-control">
+         </div>
+        <div class="mb-3">
+        <button class="btn btn-warning w-100" type="submit">Make payment</button>
+        </div>
+
+    </form>
+</div>
+</div>
+
+</div>
+
+{%endblock%}
